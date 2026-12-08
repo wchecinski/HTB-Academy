@@ -2,6 +2,20 @@
 
 My writeups and notes from [Hack The Box Academy](https://academy.hackthebox.com/) modules.
 
+## Paths
+
+### ✅ Completed
+
+<a href="https://academy.hackthebox.com/achievement/2927950/path/17">
+  <img src="assets/web-penetration-tester-badge.png" alt="Web Penetration Tester badge" width="160">
+</a>
+
+**[Web Penetration Tester](https://academy.hackthebox.com/achievement/2927950/path/17)**
+
+### 🚧 In Progress
+
+**[AI Red Teamer](#ai-red-teamer)**: writeups and notes below
+
 ## AI Red Teamer
 
 📝 [Notes](AI%20Red%20Teamer/notes.md)
